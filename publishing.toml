@@ -1,0 +1,43 @@
+version = 1
+
+[categories]
+"随笔" = "blog"
+"社会" = "society"
+"个人经历" = "about"
+"研究" = "research"
+
+[articles."个人经历/从动画到人文学科：中学课余经历总结.md"]
+slug = "middle-school-extracurricular-experience-summary"
+date = 2026-11-02
+
+[articles."个人经历/章鱼智学项目总结.md"]
+slug = "octopus-zhixue-project-summary"
+date = 2026-08-05
+
+[articles."个人经历/高中感情经历总结.md"]
+slug = "high-school-relationship-summary"
+date = 2026-10-26
+
+[articles."研究/圆锥曲线张量法学习笔记.md"]
+slug = "conic-sections-tensor-method-notes"
+date = 2024-12-07
+
+[articles."随笔/为“学习”正名——学习不是备考.md"]
+slug = "learning-not-exam-prep"
+date = 2026-08-16
+
+[articles."随笔/从内涵与外延的角度看知识.md"]
+slug = "knowledge-intension-extension"
+date = 2026-11-04
+
+[articles."随笔/把“复杂度”交给AI：写在写作之前.md"]
+slug = "before-writing"
+date = 2026-08-12
+
+[articles."随笔/自由学习：从知识探索到知识重构.md"]
+slug = "free-learning-exploration"
+date = 2026-11-21
+
+[articles."随笔/重估一切价值——关于大语言模型的一些思考.md"]
+slug = "thoughts-on-large-language-models"
+date = 2026-11-03
