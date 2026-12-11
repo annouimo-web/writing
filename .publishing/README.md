@@ -17,9 +17,10 @@ slug: free-learning
 ## 本地一次性设置（在 Writing 根目录）
 
 ```sh
-python3 -m venv .publishing/.venv
-.publishing/.venv/bin/python -m pip install -r .publishing/requirements.txt
+uv python install 3.14
 git config --local core.hooksPath .publishing/hooks
 ```
+
+需要先安装 uv（如 `brew install uv`）。Hook 使用 uv 管理的 Python 3.14 和缓存依赖，不使用系统 Python，也无需手动创建虚拟环境。首次运行可自动下载依赖；若 uv 不可用，提交将被阻止。
 
 Hook 只读检查暂存区，汇总全部错误；缺少 slug 时输出可供 AI 使用的标题。修正后重新暂存。直接执行 `.publishing/hooks/pre-commit` 可手动检查。Website 在构建时再次校验。校验器与 Website 的受信任副本保持一致；网站不执行 Writing 的脚本。

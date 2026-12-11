@@ -1,7 +1,12 @@
 #!/bin/sh
 ROOT=$(git rev-parse --show-toplevel) || exit 1
 cd "$ROOT" || exit 1
-if [ -x .publishing/.venv/bin/python ]; then
-    exec .publishing/.venv/bin/python .publishing/check.py
+# GUI Git 客户端不一定继承交互式 shell 的 PATH。
+PATH="$PATH:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin"
+export PATH
+if ! command -v uv >/dev/null 2>&1; then
+    printf '%s\n' '[publish-check] 未找到 uv，请按 .publishing/README.md 安装。' >&2
+    exit 1
 fi
-exec python3 .publishing/check.py
+exec uv run --no-project --isolated --managed-python --python 3.14 \
+    --with-requirements .publishing/requirements.txt python .publishing/check.py
