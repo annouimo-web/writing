@@ -3,7 +3,7 @@ version = 1
 [categories]
 "随笔" = "blog"
 "个人经历" = "about"
-"研究" = "research"
+"学习" = "learning"
 
 [articles."个人经历/从动画到人文学科：中学课余经历总结.md"]
 slug = "middle-school-extracurricular-experience-summary"
@@ -17,7 +17,7 @@ date = 2026-08-05
 slug = "high-school-relationship-summary"
 date = 2026-10-26
 
-[articles."研究/圆锥曲线张量法学习笔记.md"]
+[articles."学习/圆锥曲线张量法学习笔记.md"]
 slug = "conic-sections-tensor-method-notes"
 date = 2024-12-07
 
@@ -40,3 +40,7 @@ date = 2026-11-21
 [articles."随笔/重估一切价值——关于大语言模型的一些思考.md"]
 slug = "thoughts-on-large-language-models"
 date = 2026-11-03
+
+[articles."学习/为什么我们需要导数.md"]
+slug = "why-we-need-derivatives"
+date = 2026-12-16
