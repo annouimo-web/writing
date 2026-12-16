@@ -40,3 +40,7 @@ date = 2026-11-21
 [articles."随笔/重估一切价值——关于大语言模型的一些思考.md"]
 slug = "thoughts-on-large-language-models"
 date = 2026-11-03
+
+[articles."学习/为什么我们需要导数.md"]
+slug = "why-we-need-derivatives"
+date = 2026-12-16
